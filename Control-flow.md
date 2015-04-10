@@ -12,7 +12,7 @@ The application uses react-router to determine which react component to render. 
 The data flow in the application uses React's Flux architecture. A standard simplification of this architecture is this picture from the Flux site: ![Facebook Flux architecture](https://facebook.github.io/flux/img/flux-simple-f8-diagram-with-client-action-1300w.png )
 In our isomorphic application the architecture follows these same principles apart from initial data load on server side. Our application doesn't go through the dispatcher and stores to get the data on the server side. 
 
-
+![Isomorpihc Flux Diagram](img/Isomorphic_Flux.jpg)
 
 On initial load our server side render file calls out to a dataloader helper (modified from Ryan Florence's brilliant react-router-mega-demo). This dataloader receives information about the views that will be rendered and calls their static "load" method. The load method is included in each React view component that needs data to retrieve the first bit of initial data. This is done because the usual place where for example XHR requests would be made, "componentDidMount" method, is not called when React renders to string, ie. our server side rendering. This load method returns its set of data to our dataloader which completes when all data is loaded. After all data loads are finished our dataloader can pass the control back to our renderer. 
 

@@ -14,10 +14,11 @@ The NERD stack provides you with an application skeleton with [Node.js](https://
 
 The purpose of this application skeleton is to empower developers to be able to start developing their Node.js + React easily but still maintaining enough wiggle room to not get constrained into heavy frameworks.
 
-* [Installation](https://github.com/Xantier/nerd-stack/wiki/Installation)
-* [Running](https://github.com/Xantier/nerd-stack/wiki/Running)
+* [[Installation|Installation]]
+* [[Running|Running]]
 
 ##Architecture##
 
-* [Application control flow](https://github.com/Xantier/nerd-stack/wiki/Control-flow)
-* [Data Loading](https://github.com/Xantier/nerd-stack/wiki/Isomorphic-data-loading)
+* [[Application control flow|Control-flow]]
+* [[Data Loading|Isomorphic-data-loading]]
+* [[Data Access|data-access]]

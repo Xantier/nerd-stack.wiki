@@ -17,4 +17,4 @@ A simple example of a service would be a method from our userService.js file:
 ````
 In here we pass on relevant information to our repository and a call back that receives the collection we need. We populate `response.payload` with relevant data and call the next method in the chain. If the call for this method came from our apiRouter `next()` would be the respond method passing the payload back to browser using Express response. If the call came from server side `next()` would be our serverMediator returning the payload back to its caller.
 
-Note that in here we are returning both the call to the repository and call to next. This is because our isomorphic architecture expects return value when it is populating the context for server rendered views. More info on this can be found from [Control Flow article](https://github.com/Xantier/nerd-stack/wiki/Control-flow)
+Note that in here we are returning both the call to the repository and call to next. This is because our isomorphic architecture expects return value when it is populating the context for server rendered views. More info on this can be found from [[Control Flow article|Control-flow]]

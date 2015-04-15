@@ -16,8 +16,9 @@ The purpose of this application skeleton is to empower developers to be able to 
 
 This repository contains all source code for the actual implementation of the skeleton. To start using this, please refer to the installer which let's you choose few options, including your database implementation. 
 
-[Installation](https://github.com/Xantier/nerd-stack/wiki/Installation)
-[Running](https://github.com/Xantier/nerd-stack/wiki/Running)
+* [Installation](https://github.com/Xantier/nerd-stack/wiki/Installation)
+* [Running](https://github.com/Xantier/nerd-stack/wiki/Running)
 
 ##Architecture##
-[Application control flow](https://github.com/Xantier/nerd-stack/wiki/Control-flow)
+
+* [Application control flow](https://github.com/Xantier/nerd-stack/wiki/Control-flow)

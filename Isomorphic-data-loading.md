@@ -5,15 +5,15 @@ Since we are developing with Flux-ish (pure in frontend, not so in backend) arch
 Express router usually accepts a route definition and a function which handles the request, sometimes some middleware in between to do some middleware stuff like authentication or injecting some values. The function receives a request and a response and after it has done its job, it calls a method on response to return results to the browser. In our isomorphic application we are utilizing this standard express route functionality for both client and server request. For route functions that need to be isomorphic, working the same way in client and server we attach an extra function to our routes. The actual meat of our route handling becomes a middleware and returns it's results in a standard javascript object form by attaching a payload element to the response. This response element is then used on both client and server side to forward the data either to the browser or our server renderer. This way we avoid having to create multiple routers to handle requests from server and client side. 
 
 An example from this can be seen in apiRouter.js file few of our get methods are isomorphic:
-'''
+````
 router.get('/user', user.get, respond); 
-'''
-The route has a standard function (user.get) handling whatever meat needs to be churned. This user.get acts as a middleware and returns the data we need. After all the meat is churned, it will call '''next''' function passing the control flow forward. In apiRouter this means that function '''respond''' gets its turn. Response looks like this:
-'''
+````
+The route has a standard function (user.get) handling whatever meat needs to be churned. This user.get acts as a middleware and returns the data we need. After all the meat is churned, it will call ````next```` function passing the control flow forward. In apiRouter this means that function ````respond```` gets its turn. Response looks like this:
+````
 function respond(req, res) {
   res.send(JSON.stringify(res.payload));
 }
-'''
+````
 
 
 

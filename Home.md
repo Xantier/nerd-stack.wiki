@@ -22,3 +22,4 @@ This repository contains all source code for the actual implementation of the sk
 ##Architecture##
 
 * [Application control flow](https://github.com/Xantier/nerd-stack/wiki/Control-flow)
+* [Data Loading](https://github.com/Xantier/nerd-stack/wiki/Isomorphic-data-loading)

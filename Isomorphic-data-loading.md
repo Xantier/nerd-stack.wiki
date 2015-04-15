@@ -8,12 +8,26 @@ An example from this can be seen in apiRouter.js file few of our get methods are
 ````
 router.get('/user', user.get, respond); 
 ````
-The route has a standard function (user.get) handling whatever meat needs to be churned. This user.get acts as a middleware and returns the data we need. After all the meat is churned, it will call ````next```` function passing the control flow forward. In apiRouter this means that function ````respond```` gets its turn. Response looks like this:
+The route has a standard function (user.get) handling whatever meat needs to be churned. This user.get acts as a middleware and returns the data we need. After all the meat is churned, it will call ````next```` function passing the control flow forward. In apiRouter this means that function ````respond```` gets its turn. Response looks in its all simplicity like this:
 ````
 function respond(req, res) {
   res.send(JSON.stringify(res.payload));
 }
 ````
 
+We have extracted this responding so that we are able to use the same function to retrieve data for both server and client requests. For server requests our serverMediator handles determining which method is mapped to the requested route and calls that. Since the route method itself doesn't respond directly but only acts as a middleware to generate the response object we can use same functions for both server and client. Our serverMediator looks like this:
+````
+export function handleServerRequest(url, context) {
+  const matchingRoute = _.find(stack, function (route) {
+    return route.regexp.test(url);
+  });
+  if (matchingRoute) {
+    let res = {};
+    return matchingRoute.route.stack[0].handle(context, res, function () {
+      return res.payload;
+    });
+  }
+}
+````
 
-
+In here we match the first middleware function of the request and call that passing in our context and an empty res object which is populated by the route function. The last parameter is our callback acting as the ````next()```` function in place of the next function of the route.

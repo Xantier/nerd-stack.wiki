@@ -17,5 +17,5 @@ The application contains multiple implementations of databases. After you have d
 - [Redis (Windows not officially supported)](http://redis.io/download)
 - [RethinkDB (Not available on Windows)](http://rethinkdb.com/docs/install/)
 
-###Configuration###
+####Configuration####
 You can select your database implementation by modifying configuration file called config.json in app/config/ folder. In the file replace the db attribute with your chosen implementation. Actual DB settings are listed below under their respective names. Please make sure to setup your system how you have configured your database itself. Good things to change are hostname, database name and user credentials.

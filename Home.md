@@ -19,6 +19,7 @@ The purpose of this application skeleton is to empower developers to be able to 
 
 ##Architecture##
 
+* [[File Structure|File-Structure]]
 * [[Application control flow|Control-flow]]
 * [[Data Loading|Isomorphic-data-loading]]
 * [[Data Access|data-access]]

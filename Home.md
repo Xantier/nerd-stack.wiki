@@ -14,6 +14,7 @@ The NERD stack provides you with an application skeleton with [Node.js](https://
 
 The purpose of this application skeleton is to empower developers to be able to start developing their Node.js + React easily but still maintaining enough wiggle room to not get constrained into heavy frameworks.
 
+* [[CLI|CLI]]
 * [[Installation|Installation]]
 * [[Running|Running]]
 * [[Testing|Testing]]

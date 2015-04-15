@@ -18,6 +18,7 @@ The purpose of this application skeleton is to empower developers to be able to 
 * [[Installation|Installation]]
 * [[Running|Running]]
 * [[Testing|Testing]]
+* [[Deploying and Hosting|Deploying-and-Hosting]] 
 
 ##Architecture##
 

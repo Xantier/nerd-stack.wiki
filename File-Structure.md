@@ -1,24 +1,24 @@
 File structure for the application:
 ````
 app/
-   | components/
+   |components/
      ... React Components
-   | config/
+   |config/
      ... Server initialization & Database initialization
-   | data/
-      | [database instance]/
+   |data/
+      |[database instance]/
            ... Database configurations
          |persistence/
           ... Repositories and DAOs for database instance         
          |model/
           ... Database models
-   | render/
+   |render/
      ... Render entry points for both server and client rendering
-   | router/
+   |router/
      ... Express router files for views and APIs
-   | services/
+   |services/
      ... Services for data fetching and manipulation 
-   | util
+   |util
      ... Utils
 spec/
 views/

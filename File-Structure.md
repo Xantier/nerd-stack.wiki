@@ -21,10 +21,17 @@ app/
    |util
      ... Utils
 spec/
+ ... Tests
 views/
+ ... Jade view files
 app.js
+ ... Express bootstrapping
 run.js
+ ... Babel require hook wrapping the application
 gulpfile.js
+ ... Gulp tasks (build, test, run etc.)
 package.json
+ ... Project info and dependencies
 .eslintrc
+ ... Rules for linting
 ````

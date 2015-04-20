@@ -19,7 +19,7 @@ app/
    |services/
      ... Services for data fetching and manipulation 
    |util
-     ... Utils
+     ... Utility scripts
 spec/
  ... Tests
 views/

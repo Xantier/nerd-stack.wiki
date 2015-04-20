@@ -9,9 +9,9 @@ app/
       |[database instance]/
            ... Database configurations
          |persistence/
-          ... Repositories and DAOs for database instance         
+           ... Repositories and DAOs for database instance         
          |model/
-          ... Database models
+           ... Database models
    |render/
      ... Render entry points for both server and client rendering
    |router/

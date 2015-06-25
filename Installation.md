@@ -19,3 +19,8 @@ The application contains multiple implementations of databases. After you have d
 
 ####Configuration####
 You can select your database implementation by modifying configuration file called config.json in app/config/ folder. In the file replace the db attribute with your chosen implementation. Actual DB settings are listed below under their respective names. Please make sure to setup your system how you have configured your database itself. Good things to change are hostname, database name and user credentials.
+
+####Tested environments####
+|OS|Node version|Postgre|Mysql|Sqlite|Couch|Mongo|Neo4J|Redis|Rethink|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|Linux Mint 17|iojs 2.2.1|✔|✔|✔|✔|✔|✔|✔|✔|
